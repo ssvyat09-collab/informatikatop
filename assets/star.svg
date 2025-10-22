@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+<circle cx="100" cy="60" r="20" fill="#0b78d1"/>
+<text x="80" y="65" font-size="12" fill="#fff">Роутер</text>
+<circle cx="40" cy="20" r="10" fill="#fff" stroke="#0b78d1"/><text x="30" y="25" font-size="10">ПК1</text>
+<circle cx="160" cy="20" r="10" fill="#fff" stroke="#0b78d1"/><text x="150" y="25" font-size="10">ПК2</text>
+<circle cx="40" cy="100" r="10" fill="#fff" stroke="#0b78d1"/><text x="30" y="105" font-size="10">ПК3</text>
+<circle cx="160" cy="100" r="10" fill="#fff" stroke="#0b78d1"/><text x="140" y="105" font-size="10">Принтер</text>
+<line x1="100" y1="60" x2="40" y2="20" stroke="#8fc9ff" stroke-width="2"/>
+<line x1="100" y1="60" x2="160" y2="20" stroke="#8fc9ff" stroke-width="2"/>
+<line x1="100" y1="60" x2="40" y2="100" stroke="#8fc9ff" stroke-width="2"/>
+<line x1="100" y1="60" x2="160" y2="100" stroke="#8fc9ff" stroke-width="2"/>
+</svg>
